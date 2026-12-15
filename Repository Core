@@ -1,0 +1,53 @@
+URSI-Core/
+│
+├── README.md
+├── requirements.txt
+├── ursi_council.py
+│
+├── ursi/
+│   ├── __init__.py
+│   │
+│   ├── core/
+│   │   ├── __init__.py
+│   │   ├── interfaces.py
+│   │   ├── registry.py
+│   │   └── runtime.py
+│   │
+│   ├── providers/
+│   │   ├── __init__.py
+│   │   ├── openai.py
+│   │   ├── anthropic.py
+│   │   ├── google.py
+│   │   ├── ollama.py
+│   │   └── generic.py
+│   │
+│   ├── evaluation/
+│   │   ├── __init__.py
+│   │   ├── evaluator.py
+│   │   └── benchmarks.py
+│   │
+│   ├── improvement/
+│   │   ├── __init__.py
+│   │   ├── proposer.py
+│   │   └── optimizer.py
+│   │
+│   ├── governance/
+│   │   ├── __init__.py
+│   │   ├── authority.py
+│   │   └── approval.py
+│   │
+│   ├── verification/
+│   │   ├── __init__.py
+│   │   ├── invariants.py
+│   │   └── regression.py
+│   │
+│   └── infoflow/
+│       ├── __init__.py
+│       └── protocol.py
+│
+├── schemas/
+├── benchmarks/
+└── tests/
+    ├── test_interfaces.py
+    ├── test_governance.py
+    └── test_invariants.py
